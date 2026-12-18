@@ -1,58 +1,94 @@
 <!DOCTYPE html>
-<html>
-<head>
-<title>Adhixx Tech</title>
+<html><head><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADHIXX.TECH - Learn. Build. Get Hired.</title>
 <style>
-body{background:#6a00ff;color:white;text-align:center;font-family:Arial;padding:20px;margin:0}
-nav button{background:white;border:0;padding:10px 15px;border-radius:20px;font-weight:bold;margin:5px;cursor:pointer}
-.page{display:none}.active{display:block}
-.box{background:white;color:black;padding:20px;border-radius:20px;margin:15px}
-.btn{background:yellow;padding:15px 30px;border-radius:30px;color:black;text-decoration:none;font-weight:bold;display:inline-block}
-iframe{width:100%;height:700px;border:0;border-radius:20px}
-</style>
-</head>
+*{margin:0;box-sizing:border-box;font-family:Arial}
+body{background:#fff7e6}
+header{background:#000;color:#fff;padding:15px;position:sticky;top:0;z-index:99}
+.logo{font-size:28px;font-weight:900} .logo span{color:#ff0080}
+nav a{color:#fff;text-decoration:none;margin:0 6px;font-weight:bold;font-size:14px}
+.apply{background:#ff0080;color:#fff;padding:10px 20px;border-radius:30px;display:inline-block;text-decoration:none;font-weight:900;margin-top:10px}
+.hero{background:linear-gradient(180deg,#ff0080,#a100ff,#0066ff);color:#fff;text-align:center;padding:35px 15px 50px;border-radius:0 0 30px 30px}
+.badge{background:#ffe600;color:#000;padding:10px;border-radius:30px;font-weight:900;border:3px solid #000;display:inline-block}
+.hero h1{font-size:42px;line-height:1.1;margin:20px 0}.yellow{background:#ffe600;color:#000;padding:0 10px;border-radius:10px}.white{background:#fff;color:#ff0080;padding:0 10px;border-radius:10px}
+.btn{background:#fff;color:#000;padding:15px 25px;border-radius:30px;font-weight:900;display:block;margin:12px auto;max-width:320px;text-decoration:none;border:3px solid #000}
+.btn2{background:#000;color:#fff;padding:15px 25px;border-radius:30px;font-weight:900;display:block;margin:12px auto;max-width:320px;text-decoration:none;border:3px solid #fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:15px}
+.card{background:#fff;border:3px solid #000;border-radius:20px;padding:20px;text-align:center;box-shadow:6px 6px 0 #000}
+.card b{font-size:26px}.card p{margin-top:8px}
+.section{padding:25px 15px;text-align:center}.section h2{font-size:32px}
+.dom{background:#fff;border:3px solid #000;border-radius:20px;padding:20px;margin:12px 0;box-shadow:6px 6px 0 #000}
+.dom b{font-size:22px}.dom a{background:#000;color:#fff;padding:8px 18px;border-radius:20px;display:inline-block;text-decoration:none;margin-top:10px;font-weight:bold}
+.journey{background:#000;color:#fff;border-radius:30px;padding:25px 15px;margin:15px}
+.step{background:#fff;color:#000;border-radius:15px;padding:15px;margin:12px 0;text-align:left;border:3px solid #ffe600}
+.step b{font-size:18px}
+.formbox{background:linear-gradient(180deg,#ff0080,#a100ff);border-radius:25px;padding:20px;margin:15px;border:3px solid #000}
+.formbox a{background:#ffe600;color:#000;padding:16px;display:block;border-radius:30px;font-weight:900;text-decoration:none;font-size:18px}
+.terms{background:#fff;border:3px solid #000;border-radius:20px;padding:20px;margin:15px;text-align:left;box-shadow:6px 6px 0 #7b00ff}
+footer{background:#000;color:#fff;text-align:center;padding:20px}
+</style></head>
 <body>
-<h1>ADHIXX TECH 🔥</h1>
-<nav>
-<button onclick="show('home')">HOME</button>
-<button onclick="show('domains')">DOMAINS</button>
-<button onclick="show('form')">ADMISSION FORM</button>
-<button onclick="show('about')">ABOUT US</button>
-</nav>
+<header><div class="logo">ADHIXX<span>.TECH</span> ✨</div>
+<nav><a href="#home">Home</a><a href="#domains">Domains</a><a href="#journey">Journey</a><a href="#apply">Apply</a><a href="#terms">Terms</a></nav>
+<a class="apply" href="https://forms.gle/kD8LFAyJs4oJ3T5k8">Apply Now 🚀</a></header>
 
-<div id="home" class="page active">
-<h2>Learn. Build. Get Hired.</h2>
-<div class="box"><h3>Welcome to Adhixx Tech!</h3><p>Learn Coding, AI, Web Design & Digital Skills</p></div>
-<button class="btn" onclick="show('domains')">Explore Domains →</button><br><br>
-<button class="btn" onclick="show('form')">Apply Now →</button>
+<div class="hero" id="home">
+<div class="badge">✨ NO.1 GEN-Z INTERNSHIP IN INDIA • 100% PRACTICAL ✨</div>
+<h1>LEARN. BUILD.<br><span class="yellow">GET CERTIFIED.</span><br><span class="white">GET HIRED. 💅</span></h1>
+<p style="font-size:18px;line-height:1.5">No boring theory. Only <b>real projects</b>, mentor support, certificate + LOR that actually flexes in your resume & placements.</p>
+<a class="btn" href="#domains">Explore Domains ✨</a>
+<a class="btn2" href="#apply">Apply Free → It's FREE</a>
 </div>
 
-<div id="domains" class="page">
-<h2>OUR DOMAINS</h2>
-<div class="box"><h3>💻 Web Development</h3><p>HTML, CSS, JavaScript, Websites</p></div>
-<div class="box"><h3>🤖 Artificial Intelligence</h3><p>AI Tools, ChatGPT, Machine Learning</p></div>
-<div class="box"><h3>🎨 UI / UX Design</h3><p>Design, Figma, Canva</p></div>
-<div class="box"><h3>📱 Digital Marketing</h3><p>Instagram, SEO, Content</p></div>
+<div class="grid">
+<div class="card"><b>10K+ 😍</b><p>Happy Students</p></div>
+<div class="card" style="background:#ffe600"><b>12+ 🔥</b><p>Hot Domains</p></div>
+<div class="card" style="background:#b3f0ff"><b>100% 💻</b><p>Practical Only</p></div>
+<div class="card" style="background:#ffc7e6"><b>✅🎓</b><p>Verified Certificate</p></div>
 </div>
 
-<div id="form" class="page">
-<h2>ADMISSION FORM</h2>
-<div class="box"><p>Fill the form below to Join Adhixx Tech</p>
-<a class="btn" href="https://forms.gle/kD8LFAyJs4oJ3T5k8">Open Admission Form →</a></div>
+<div class="section"><h2>Why Everyone Chooses<br><span style="background:#ff0080;color:#fff;padding:2px 15px;border-radius:20px;font-size:20px">ADHIXX?</span> 🤔💜</h2>
+<div class="grid">
+<div class="card"><b>💻 Real Projects</b><p>Build portfolio projects recruiters actually ask about.</p></div>
+<div class="card" style="background:#ffe600"><b>👩‍🏫 Mentor Support</b><p>Stuck? Just ping. Mentor replies fast, like a friend.</p></div>
+<div class="card" style="background:#cceaff"><b>🎓 Certificate + LOR</b><p>Verifiable certificate + LOR for LinkedIn.</p></div>
+<div class="card" style="background:#e6ccff"><b>⏰ Flexible</b><p>Learn at your pace. College friendly.</p></div>
+</div>
+<div class="card" style="background:#000;color:#fff"><b>🚀 From Zero to Placed ✨</b><p>Thousands building career with ADHIXX. Ab teri baari hai.</p></div>
 </div>
 
-<div id="about" class="page">
-<h2>ABOUT US</h2>
-<div class="box" style="text-align:left"><h3>Who We Are</h3><p>Adhixx Tech is a learning platform to teach practical skills - Coding, AI, Design & Digital Skills. Learn by doing real projects.</p></div>
-<div class="box" style="text-align:left"><h3>Terms & Conditions</h3><p>1. All course content is for learning purpose only.<br>2. Fees once paid are non-refundable.<br>3. Students must not share course material.<br>4. Certificates given after course completion.<br>5. Adhixx Tech can update courses & terms anytime.</p></div>
+<div class="section" id="domains"><h2>Pick Your Vibe 💜</h2><p>Tap Apply — it opens form below 👇</p>
+<div class="dom" style="background:#ffc7e6">☕<br><b>Java Developer</b><br><a href="#apply">Apply →</a></div>
+<div class="dom" style="background:#c8ffd4">🐍<br><b>Python Developer</b><br><a href="#apply">Apply →</a></div>
+<div class="dom" style="background:#ffe6b3">💻<br><b>Web Development</b><br><a href="#apply">Apply →</a></div>
+<div class="dom" style="background:#cceaff">🤖<br><b>AI / Machine Learning</b><br><a href="#apply">Apply →</a></div>
+<div class="dom" style="background:#e6ccff">🎨<br><b>UI / UX Design</b><br><a href="#apply">Apply →</a></div>
+<div class="dom" style="background:#fff3a3">📱<br><b>Digital Marketing</b><br><a href="#apply">Apply →</a></div>
+<div class="dom" style="background:#ffc7e6">📊<br><b>Data Science</b><br><a href="#apply">Apply →</a></div>
+<div class="dom" style="background:#c8ffd4">📱<br><b>App Development</b><br><a href="#apply">Apply →</a></div>
 </div>
 
-<script>
-function show(id){
-document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
-document.getElementById(id).classList.add('active');
-window.scrollTo(0,0);
-}
-</script>
-</body>
-</html>
+<div class="journey" id="journey"><h2 style="font-size:30px">Your Journey:<br>Registration ➡️ Certificate 🎓</h2>
+<div class="step"><b>1️⃣ Fill Form (1 min)</b><br>Choose domain + duration, hit submit.</div>
+<div class="step"><b>2️⃣ Confirmation</b><br>Our team contacts you within 24 hours.</div>
+<div class="step"><b>3️⃣ Learn + Build Live Projects</b><br>Mentor, tasks, doubt support.</div>
+<div class="step"><b>4️⃣ Submit Final Project</b><br>Build one solid project for portfolio.</div>
+<div class="step"><b>5️⃣ Get Certificate + LOR 🎉</b><br>Verifiable certificate on email. Flex on LinkedIn.</div>
+<a class="apply" href="#apply">Start My Journey →</a></div>
+
+<div class="section" id="apply"><h2>APPLICATION FORM 📝</h2><p style="background:#ff0080;color:#fff;display:inline-block;padding:5px 15px;border-radius:20px;font-weight:900">FREE</p><p style="margin-top:10px">Fill in 1 minute.</p>
+<div class="formbox"><p style="color:#fff;margin-bottom:15px;font-weight:bold">Click below to open your Google Form 👇<br>Full Name, Phone, WhatsApp, Email, College, Education, Domain, Duration — all inside form.</p>
+<a href="https://forms.gle/kD8LFAyJs4oJ3T5k8">OPEN GOOGLE FORM → It's FREE</a></div></div>
+
+<div class="section" id="terms"><h2>TERMS & CONDITIONS 📜</h2>
+<div class="terms">
+<p><b>1. Eligibility:</b> Any college student / fresher can apply.</p><br>
+<p><b>2. Certificate:</b> Only after completing tasks & final project.</p><br>
+<p><b>3. Conduct:</b> Plagiarism / fake submissions = cancellation.</p><br>
+<p><b>4. Privacy:</b> Your data is used only for internship communication.</p><br>
+<p><b>5. Contact:</b><br><b>adhixx.tech.01@gmail.com</b></p><br>
+<p>© 2026 ADHIXX.TECH - All Rights Reserved.</p>
+</div></div>
+
+<footer><h3>ADHIXX.TECH ✨</h3><p>Learn. Build. Get Certified. Get Hired.</p><br><a class="apply" href="https://forms.gle/kD8LFAyJs4oJ3T5k8">Apply Now 🚀</a></footer>
+</body></html>

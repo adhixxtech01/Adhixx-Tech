@@ -1,35 +1,62 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ADHIXX.TECH - 100% Virtual Internship | Get Offer Letter + Certificate</title>
+<html><head><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADHIXX.TECH - 100% Virtual Internship</title>
 <style>
-*{margin:0;box-sizing:border-box;font-family:'Segoe UI',Arial}
-body{background:linear-gradient(180deg,#050A1F,#0A1A4A,#1E3A8A,#2563EB);color:#fff;min-height:100vh}
+*{margin:0;box-sizing:border-box;font-family:Arial}
+body{background:linear-gradient(180deg,#050A1F,#0A1A4A,#1E3A8A,#2563EB);color:#fff;padding-bottom:80px}
 a{text-decoration:none}
 .top{background:#00C853;color:#fff;text-align:center;padding:9px;font-size:13px;font-weight:800}
-header{background:rgba(5,10,31,.95);padding:14px 15px;position:sticky;top:0;z-index:99;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,.15)}
-.logo{font-size:24px;font-weight:900;color:#fff}.logo span{background:linear-gradient(90deg,#60A5FA,#93C5FD,#BFDBFE);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:12px}
-nav a{color:#DBEAFE;font-size:12px;font-weight:700;background:rgba(255,255,255,.12);padding:7px 10px;border-radius:20px;border:1px solid rgba(255,255,255,.2)}
+header{background:#050A1F;padding:14px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:99}
+.logo{font-size:24px;font-weight:900}.logo span{color:#60A5FA}
 .apply{background:#fff;color:#0A1A4A;padding:9px 16px;border-radius:30px;font-weight:900;font-size:13px}
-.hero{text-align:center;padding:35px 15px 25px}
-.pill{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);padding:9px 16px;border-radius:30px;font-size:13px;font-weight:800;color:#DBEAFE}
-.hero h1{font-size:42px;line-height:1.15;margin:20px 0;color:#fff}
-.hero h1 span{background:linear-gradient(90deg,#BFDBFE,#fff,#60A5FA);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:#DBEAFE;line-height:1.6;font-size:16px}
-.bigbox{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:22px;padding:18px;margin:22px auto;max-width:420px;text-align:left;line-height:2;font-weight:800;backdrop-filter:blur(5px)}
-.btn{background:#fff;color:#0A1A4A;padding:16px;border-radius:30px;font-weight:900;display:block;margin:12px auto;max-width:340px;text-align:center}
-.btn2{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);padding:16px;border-radius:30px;font-weight:900;display:block;margin:12px auto;max-width:340px;text-align:center}
-.page{padding:30px 15px}
-.page h2{font-size:30px;text-align:center;margin-bottom:8px}
-.page .sub{text-align:center;color:#BFDBFE;margin-bottom:20px}
+nav{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;padding:12px}
+nav a{color:#DBEAFE;font-size:12px;font-weight:700;background:rgba(255,255,255,.12);padding:7px 10px;border-radius:20px}
+.hero{text-align:center;padding:30px 15px}
+.hero h1{font-size:40px;line-height:1.2;margin:18px 0}.hero h1 span{color:#BFDBFE}
+.hero p{color:#DBEAFE;line-height:1.6}
+.bigbox{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:16px;margin:20px auto;max-width:400px;text-align:left;line-height:2;font-weight:800}
+.btn{background:#fff;color:#0A1A4A;padding:15px;border-radius:30px;font-weight:900;display:block;margin:12px auto;max-width:340px;text-align:center}
+.page{padding:25px 15px}.page h2{font-size:28px;text-align:center}.sub{text-align:center;color:#BFDBFE;margin:8px 0 18px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:18px;text-align:center}
-.card b{font-size:18px}.card p{color:#DBEAFE;font-size:13px;margin-top:6px;line-height:1.5}
-.dom{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:16px;margin:10px 0;display:flex;justify-content:space-between;align-items:center}
-.dom b{font-size:17px}.dom span{font-size:12px;color:#BFDBFE}.dom a{background:#fff;color:#0A1A4A;padding:8px 16px;border-radius:20px;font-weight:800;font-size:13px}
-.govt{background:linear-gradient(135deg,#064E3B,#00C853);border-radius:25px;padding:25px;text-align:center}
-.govt .num{background:#fff;color:#000;display:inline-block;padding:10px 18px;border-radius:12px;font-weight:900;margin:15px 0;font-size:16px;letter-spacing:1px}
-.students{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.3);border-radius:25px;padding:25px;text-align:center}
-.big{font-size:48px;font-weight:900}
-.formbox{background:#fff;color:#111;border-radius:25px;padding:25px;text-align:center}
-.formbox a{background:#0A1A4A;color:#fff;padding:16px;display:block;border-radius:30px;font-weight:900;margin-top:15px
+.card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:16px;text-align:center}
+.dom{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:14px;margin:9px 0;display:flex;justify-content:space-between;align-items:center}
+.dom a{background:#fff;color:#0A1A4A;padding:7px 14px;border-radius:20px;font-weight:800;font-size:13px}
+.govt{background:#00C853;border-radius:25px;padding:25px;text-align:center;border:3px solid #fff}
+.govt .num{background:#fff;color:#000;display:inline-block;padding:10px 18px;border-radius:12px;font-weight:900;margin:14px 0}
+.students{background:rgba(255,255,255,.1);border:1px solid #fff;border-radius:25px;padding:22px;text-align:center}
+.formbox{background:#fff;color:#111;border-radius:25px;padding:22px;text-align:center}
+.formbox a{background:#0A1A4A;color:#fff;padding:15px;display:block;border-radius:30px;font-weight:900;margin-top:12px}
+.terms{background:#050A1F;border:3px solid #F9A8D4;border-radius:20px;padding:20px;line-height:1.8;font-size:14px}
+.fixed{position:fixed;bottom:0;left:0;right:0;background:#050A1F;padding:10px;display:flex;gap:10px;z-index:999;border-top:1px solid rgba(255,255,255,.3)}
+.fixed a{flex:1;text-align:center;padding:14px;border-radius:30px;font-weight:900}
+footer{background:#050A1F;text-align:center;padding:20px}
+</style></head>
+<body>
+<div class="top">🟢 LIVE • Govt. Recognised MSME • 100% Virtual Internship</div>
+<header><div class="logo">ADHIXX<span>.TECH</span> ✨</div><a class="apply" href="#apply">Apply Now 🚀</a></header>
+<nav><a href="#home">🏠 Home</a><a href="#domains">💻 Domains</a><a href="#govt">🇮🇳 Govt. Verified</a><a href="#students">🎓 Students</a><a href="#apply">📝 Apply</a><a href="#terms">📜 Terms</a></nav>
+
+<div class="hero" id="home"><div style="background:rgba(255,255,255,.12);display:inline-block;padding:9px 16px;border-radius:30px;font-size:13px;font-weight:800">⭐ NO.1 GEN-Z INTERNSHIP • 100% PRACTICAL ⭐</div><h1>LEARN. BUILD.<br><span>GET CERTIFIED.</span><br>GET HIRED. ✏️</h1><p>No boring theory. Only real projects, mentor support, certificate + LOR.</p><div class="bigbox">✅ 1. Verified Program<br>⚡ 2. Instant Offer Letter<br>💻 3. 100% Online Course<br>🎓 After Completion, Certificate Will Be Provided Instantly!</div><a class="btn" href="#apply">Apply Now - It's FREE 🚀</a><a class="btn" href="#domains" style="background:transparent;color:#fff;border:1px solid #fff">Explore Domains ↓</a></div>
+
+<div class="page" id="domains"><h2>Pick Your Vibe 💙</h2><p class="sub">12 Domains • Tap Apply</p>
+<div class="dom"><b>🤖 Artificial Intelligence</b><a href="#apply">Apply →</a></div>
+<div class="dom"><b>☕ Java Developer</b><a href="#apply">Apply →</a></div>
+<div class="dom"><b>🐍 Python Developer</b><a href="#apply">Apply →</a></div>
+<div class="dom"><b>💻 Web Development</b><a href="#apply">Apply →</a></div>
+<div class="dom"><b>🎨 UI / UX Design</b><a href="#apply">Apply →</a></div>
+<div class="dom"><b>📊 Data Science</b><a href="#apply">Apply →</a></div>
+<div class="dom"><b>📱 Digital Marketing</b><a href="#apply">Apply →</a></div>
+<div class="dom"><b>🛡️ Cybersecurity</b><a href="#apply">Apply →</a></div>
+<div class="dom"><b>🧠 Machine Learning</b><a href="#apply">Apply →</a></div>
+<div class="dom"><b>🚀 Full Stack Development</b><a href="#apply">Apply →</a></div>
+<div class="dom"><b>⚙️ C++ Programming</b><a href="#apply">Apply →</a></div>
+<div class="dom"><b>📈 Data Analytics</b><a href="#apply">Apply →</a></div></div>
+
+<!-- GOVT IN MIDDLE -->
+<div class="page" id="govt"><h2>Government Recognised 🇮🇳</h2><p class="sub">100% Trusted • Verified • Official</p><div class="govt"><div style="font-size:40px">🇮🇳</div><h3 style="font-size:22px;margin:10px 0">ADHIXX.TECH is Government Recognised MSME</h3><p>Registered under Ministry of MSME, Govt. of India</p><div class="num">UDYAM-MH-26-1296810</div><p>Udyam Registration Number<br>Verify on udyamregistration.gov.in</p><p style="margin-top:12px;font-weight:800">✅ Verified • ✅ Trusted • ✅ Genuine Certificate</p></div></div>
+
+<div class="page" id="students"><h2>Students Love ADHIXX ❤️</h2><div class="students"><div style="font-size:40px">🎓</div><div style="font-size:48px;font-weight:900">1000+</div><p style="font-weight:800">Students Are With Us</p><p style="color:#DBEAFE;margin-top:10px;line-height:1.6">1000+ students got <b style="color:#fff">Offer Letter + Certificate</b> after completing internship!</p><a class="btn" href="#apply" style="margin-top:15px">Join 1000+ Students →</a></div></div>
+
+<div class="page" id="apply"><h2>APPLICATION FORM 📝</h2><p class="sub">FREE • 1 Minute • Instant Offer Letter</p><div class="formbox"><h3>Fill Your Application Form</h3><p style="color:#555;margin-top:10px">Full Name, Phone, WhatsApp, Email, College, Education, Domain, Duration — all inside form.</p><a href="https://forms.gle/kD8LFAyJs4oJ3T5k8">OPEN GOOGLE FORM → It's FREE</a><p style="margin-top:10px;font-size:13px;color:#666">After submit, Instant Offer Letter ⚡</p></div></div>
+
+<div class="page" id="terms"><h2>

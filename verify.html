@@ -3,40 +3,57 @@
 <title>Verify Certificate - ADHIXX.TECH</title>
 <style>
 *{margin:0;box-sizing:border-box;font-family:Arial}
-body{background:#0A1A4A;color:#111;min-height:100vh;padding:20px}
-.top{text-align:center;color:#fff}
-.top h2{font-size:26px;letter-spacing:2px}
+body{background:#0A1A4A;min-height:100vh;padding:15px}
+.top{text-align:center;color:#fff;padding:15px 0}
+.top h2{font-size:28px}
 .top h2 span{color:#FFD700}
-.top p{color:#FFD700;font-size:12px;letter-spacing:1px;margin-top:4px}
-.card{background:#FFFDF5;max-width:430px;margin:20px auto;border-radius:20px;padding:25px;text-align:center;border:3px solid #FFD700;box-shadow:0 10px 30px rgba(0,0,0,.4)}
-.badge{background:#00C853;color:#fff;display:inline-block;padding:8px 18px;border-radius:30px;font-weight:900;font-size:13px}
-.badge-fail{background:#FF1744;color:#fff;display:inline-block;padding:8px 18px;border-radius:30px;font-weight:900;font-size:13px}
-h1{font-size:26px;margin:12px 0 4px;color:#0A1A4A}
-.sub{color:#666;font-size:14px}
-.row{display:flex;justify-content:space-between;text-align:left;padding:12px 0;border-bottom:1px solid #E8D9A0;font-size:15px}
-.row span{color:#666}
-.row b{color:#0A1A4A}
-.verified{font-size:50px;margin:12px 0}
-.btn{background:#0A1A4A;color:#fff;padding:14px;border-radius:30px;display:block;margin-top:18px;font-weight:900;text-decoration:none}
-.foot{text-align:center;color:#BFDBFE;font-size:12px;margin-top:10px;line-height:1.6}
+.top p{color:#FFD700;font-size:12px;margin-top:4px;letter-spacing:2px}
+.popup{background:#fff;max-width:420px;margin:15px auto;border-radius:20px;padding:25px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.popup h2{font-size:26px}
+.shield{text-align:center;font-size:55px;margin:10px 0 5px}
+.sub{color:#666;text-align:center;font-size:15px;line-height:1.5}
+.inputrow{display:flex;gap:8px;margin:18px 0}
+.inputrow input{flex:1;padding:13px;border:1px solid #ddd;border-radius:10px;font-size:16px;font-weight:700}
+.inputrow button{background:#2563EB;color:#fff;border:0;padding:13px 20px;border-radius:10px;font-weight:900;cursor:pointer}
+.card{background:#F8FAFF;border:1px solid #E5E7EB;border-radius:15px;padding:18px;margin-top:10px}
+.card-top{display:flex;gap:12px;align-items:flex-start}
+.avatar{width:55px;height:55px;background:#D1FAE5;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px}
+.card h3{font-size:22px}
+.verified-badge{display:inline-block;background:#D1FAE5;color:#065F46;border:1px solid #A7F3D0;padding:5px 12px;border-radius:20px;font-size:13px;font-weight:900;margin-top:8px}
+.pill{background:#F1F5F9;padding:8px 12px;border-radius:8px;display:inline-block;font-size:13px;font-weight:700;color:#334155;margin-top:10px;margin-right:6px}
+.green{text-align:center;color:#00C853;font-weight:900;margin-top:14px;font-size:16px}
+.fail{text-align:center;color:#FF1744;font-weight:900;margin-top:14px}
+.btn{background:#0A1A4A;color:#fff;padding:14px;border-radius:30px;display:block;text-align:center;margin-top:18px;font-weight:900;text-decoration:none}
+.foot{text-align:center;color:#BFDBFE;font-size:12px;margin-top:12px;line-height:1.6}
 </style></head>
 <body>
-<div class="top"><h2>ADHIXX<span>.TECH</span> ✨</h2><p>LEARN • BUILD • INNOVATE • GROW</p><p style="color:#fff;font-size:12px;margin-top:6px">Certificate Verification System</p></div>
-<div class="card" id="result">Checking...</div>
-<p class="foot">📧 adhixx.tech.01@gmail.com<br>Govt. MSME Verified • UDYAM-MH-26-1296810<br>📍 Pune, Maharashtra, India</p>
+<div class="top"><h2>ADHIXX<span>.TECH</span> ✨</h2><p>LEARN • BUILD • INNOVATE • GROW</p></div>
+<div class="popup">
+<h2>Verify Certificate <span style="float:right;color:#999">✕</span></h2>
+<div class="shield">🛡️</div>
+<p class="sub">Enter Student Name<br>to validate authenticity.</p>
+<div class="inputrow"><input id="cname" placeholder="Ex: Shrutika Kute"><button onclick="check()">Verify</button></div>
+<div id="result"></div>
+<a class="btn" href="https://adhixxtech01.github.io/Adhixx-Tech/">Back to Home →</a>
+</div>
+<p class="foot">📧 adhixx.tech.01@gmail.com<br>Govt. MSME Verified • UDYAM-MH-26-1296810 • Pune</p>
 <script>
 var students={
-"AHT-2026-001":{name:"Shrutika Kute",domain:"AI",duration:"1 Month (1 May to 28 May)",date:"28 May 2026",id:"AHT-2026-001"},
-"ADHIXX001":{name:"Priya Sharma",domain:"Web Development",duration:"4 Weeks",date:"15 Jan 2026",id:"ADHIXX001"},
-"ADHIXX002":{name:"Rahul Patil",domain:"Python Developer",duration:"4 Weeks",date:"15 Jan 2026",id:"ADHIXX002"}
+"SHRUTIKA KUTE":{name:"Shrutika Kute",domain:"AI",date:"May 2026",duration:"1 Month (1 May to 28 May)"},
+"PRIYA SHARMA":{name:"Priya Sharma",domain:"WEB DEVELOPMENT",date:"Jan 2026",duration:"4 Weeks"},
+"RAHUL PATIL":{name:"Rahul Patil",domain:"PYTHON DEVELOPER",date:"Jan 2026",duration:"4 Weeks"}
 };
-var id=new URLSearchParams(window.location.search).get("id");
+function check(){
+var name=document.getElementById("cname").value.trim().toUpperCase();
 var r=document.getElementById("result");
-if(id && students[id]){
-var s=students[id];
-r.innerHTML='<span class="badge">✅ VERIFIED CERTIFICATE</span><div class="verified">🎓</div><h1>'+s.name+'</h1><p class="sub">Certificate ID: <b>'+s.id+'</b></p><div style="margin-top:18px;text-align:left"><div class="row"><span>Student Name</span><b>'+s.name+'</b></div><div class="row"><span>Domain</span><b>'+s.domain+'</b></div><div class="row"><span>Duration</span><b>'+s.duration+'</b></div><div class="row"><span>Completion Date</span><b>'+s.date+'</b></div><div class="row"><span>Issued By</span><b>ADHIXX.TECH</b></div><div class="row"><span>Status</span><b style="color:#00C853">✔ Completed</b></div></div><p style="color:#666;font-size:13px;margin-top:15px">This is to certify that <b>'+s.name+'</b> has successfully completed the internship in <b>'+s.domain+'</b> at ADHIXX.TECH.<br><br>This certificate is genuine and verified.</p><a class="btn" href="https://adhixxtech01.github.io/Adhixx-Tech/">Visit ADHIXX.TECH →</a>';
+if(students[name]){
+var s=students[name];
+r.innerHTML='<div class="card"><div class="card-top"><div class="avatar">✅</div><div><h3>'+s.name+'</h3><span class="verified-badge">✔ Verified</span></div></div><div><span class="pill">💼 '+s.domain+'</span><br><span class="pill">📅 '+s.date+'</span><br><span class="pill">⏰ '+s.duration+'</span></div><p class="green">Verified & Certified</p></div>';
 }else{
-r.innerHTML='<span class="badge-fail">❌ NOT FOUND</span><div class="verified">⚠️</div><h1>Invalid Certificate ID</h1><p class="sub">ID: <b>'+(id||"No ID")+'</b><br><br>This Certificate ID is not found in our records.</p><p style="margin-top:12px;font-weight:800">📧 adhixx.tech.01@gmail.com</p>';
+r.innerHTML='<p class="fail">❌ Certificate Not Found<br><span style="font-size:13px;color:#666;font-weight:400">Name: '+name+' not found</span></p>';
 }
+}
+var urlName=new URLSearchParams(window.location.search).get("name");
+if(urlName){document.getElementById("cname").value=urlName;check();}
 </script>
 </body></html>

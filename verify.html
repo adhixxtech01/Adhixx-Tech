@@ -1,74 +1,167 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Verified - Adhixx Technologies</title>
-<style>
-body{margin:0;font-family:Arial,sans-serif;background:#eef2f7;display:flex;justify-content:center;padding:20px}
-.card{background:#fff;width:100%;max-width:440px;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,0.15);overflow:hidden;text-align:center}
-.top{background:#0a1a4d;color:#fff;padding:22px}
-.top h1{margin:0;font-size:22px;letter-spacing:2px}
-.top p{margin:6px 0 0;color:#f5c542;font-size:12px;letter-spacing:1px}
-.content{padding:30px 22px}
-.tick{width:90px;height:90px;background:#22c55e;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto;font-size:50px;color:#fff;box-shadow:0 0 0 10px #dcfce7}
-.verified-text{color:#16a34a;font-weight:bold;font-size:18px;margin-top:18px;letter-spacing:1px}
-h2{font-size:26px;color:#0a1a4d;margin:10px 0 5px}
-.sub{color:#555;font-size:15px;margin:0}
-.box{background:#f8f9ff;border:1px solid #e5e7eb;border-radius:12px;padding:16px;margin-top:22px;text-align:left}
-.box p{margin:10px 0;font-size:15px;color:#333}
-.box b{color:#0a1a4d}
-.status{background:#dcfce7;color:#166534;padding:10px;border-radius:8px;text-align:center;font-weight:bold;margin-top:18px}
-.footer{font-size:12px;color:#888;padding:0 20px 20px}
-input{width:92%;padding:12px;border:1px solid #ddd;border-radius:10px;font-size:15px}
-button{background:#0a1a4d;color:#fff;border:none;padding:12px 28px;border-radius:10px;margin-top:12px;font-size:15px;cursor:pointer}
-</style>
-</head>
-<body>
-<div class="card">
-<div class="top">
-<h1>ADHIXX TECHNOLOGIES</h1>
-<p>CERTIFICATE VERIFICATION</p>
-</div>
-<div class="content">
-<div id="result">
-<p>Enter Student Name to Verify</p>
-<input type="text" id="nameInput" placeholder="Ex: Priya Sharma">
-<br>
-<button onclick="check()">Verify Now</button>
-</div>
-</div>
-<div class="footer">Verified by Adhixx Technologies, Pune</div>
-</div>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Certificate Verification | Adhixx Tech</title>
 
-<script src="students.js"></script>
-<script>
-function check(){
-  const n = document.getElementById('nameInput').value;
-  if(n) window.location.href = 'verify.html?name=' + encodeURIComponent(n);
-}
-const params = new URLSearchParams(window.location.search);
-const urlName = params.get('name');
-if(urlName){
-  const found = students.find(s => s.name.toLowerCase() === urlName.toLowerCase().trim());
-  const box = document.getElementById('result');
-  if(found){
-    box.innerHTML = `
-      <div class="tick">✓</div>
-      <div class="verified-text">VERIFIED ✅</div>
-      <h2>${found.name}</h2>
-      <p class="sub">has successfully completed internship</p>
-      <div class="box">
-        <p><b>Domain:</b> ${found.domain}</p>
-        <p><b>Duration:</b> ${found.duration}</p>
-        <p><b>Certificate No:</b> ${found.id}</p>
-      </div>
-      <div class="status">Internship Completed & Verified ✅</div>
-    `;
-  } else {
-    box.innerHTML = `<div style="font-size:50px">❌</div><h2>Not Found</h2><p>No record found for "<b>${urlName}</b>"</p><p><a href="verify.html">Try Again</a></p>`;
-  }
-}
-</script>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f6fa;
+      color: #1e293b;
+    }
+
+    header {
+      background: #123b75;
+      color: white;
+      padding: 22px;
+      text-align: center;
+      font-size: 26px;
+      font-weight: bold;
+    }
+
+    .card {
+      max-width: 540px;
+      margin: 48px auto;
+      padding: 32px;
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 18px;
+      box-shadow: 0 8px 28px #123b7512;
+      text-align: center;
+    }
+
+    .tick {
+      display: grid;
+      place-items: center;
+      width: 70px;
+      height: 70px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background: #16803c;
+      color: white;
+      font-size: 42px;
+    }
+
+    h1 {
+      color: #16803c;
+      font-size: 25px;
+    }
+
+    h2 {
+      color: #123b75;
+      font-size: 32px;
+      margin: 12px 0;
+    }
+
+    p { line-height: 1.6; }
+
+    .details {
+      margin-top: 24px;
+      border-top: 1px solid #e2e8f0;
+      text-align: left;
+    }
+
+    .item {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .item strong { text-align: right; }
+
+    footer {
+      text-align: center;
+      color: #64748b;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    a { color: #123b75; }
+
+    @media (max-width: 580px) {
+      .card {
+        margin: 20px 12px;
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>Adhixx Tech</header>
+
+  <main class="card">
+    <div id="result"></div>
+  </main>
+
+  <footer>
+    Official Certificate Verification Portal<br>
+    <a href="./">Back to Adhixx Tech</a>
+  </footer>
+
+  <script>
+    // Add a record only after the student completes the internship.
+    const certificates = {
+      "AT-2026-001": {
+        name: "Shrutika Kute",
+        domain: "Python Development",
+        duration: "2 Months",
+        date: "19 December 2026"
+      }
+    };
+
+    const id = new URLSearchParams(location.search).get("id");
+    const result = document.getElementById("result");
+
+    const student = Object.prototype.hasOwnProperty.call(
+      certificates, id
+    ) ? certificates[id] : null;
+
+    if (student) {
+      result.innerHTML = `
+        <div class="tick" aria-label="Verified">✓</div>
+        <h1>Certificate Verified</h1>
+        <p>This is to certify that</p>
+        <h2 id="name"></h2>
+        <p>has successfully completed the internship
+           at <strong>Adhixx Tech</strong>.</p>
+
+        <div class="details">
+          <div class="item">
+            <span>Certificate ID</span><strong id="cid"></strong>
+          </div>
+          <div class="item">
+            <span>Domain</span><strong id="domain"></strong>
+          </div>
+          <div class="item">
+            <span>Duration</span><strong id="duration"></strong>
+          </div>
+          <div class="item">
+            <span>Issue date</span><strong id="date"></strong>
+          </div>
+        </div>
+      `;
+
+      document.getElementById("name").textContent = student.name;
+      document.getElementById("cid").textContent = id;
+      document.getElementById("domain").textContent = student.domain;
+      document.getElementById("duration").textContent = student.duration;
+      document.getElementById("date").textContent = student.date;
+    } else {
+      result.innerHTML = `
+        <h2>Certificate not found</h2>
+        <p>We could not verify this certificate ID.</p>
+      `;
+    }
+  </script>
 </body>
 </html>
+
+
